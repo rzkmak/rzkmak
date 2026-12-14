@@ -1,6 +1,6 @@
 Hi, I'm **Rizki** (`rzkmak`), a software engineer focused on building reliable customer products. Most of my work centers on practical architecture, scalability, and testing methodologies, always with security in mind.
 
-I especially enjoy working in early 0-to-1 stages, stepping into high-stakes wartime situations, and contributing to technical research. If you'd like to connect or collaborate, feel free to reach out at [rizki@rzkmak.com](mailto:rizki@rzkmak.com).
+I especially enjoy working in early 0-to-1 stages, stepping into high-stakes wartime situations, and contributing to technical research. I occasionally share notes and writing at [rzkmak.com](https://rzkmak.com/). If you'd like to connect or collaborate, feel free to reach out at [rizki@rzkmak.com](mailto:rizki@rzkmak.com).
 
 ### 📌 Repositories
 
