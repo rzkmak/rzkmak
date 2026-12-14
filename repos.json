@@ -1,0 +1,14 @@
+{
+  "owner": "rzkmak",
+  "sortBy": "pushedAt",
+  "repos": [
+    "opencode-neuralwatt-models",
+    "opencode-deepseek-websearch",
+    "orca-neuralwatt-usage",
+    "skills",
+    "example-receipt-extraction-eval",
+    "pspec",
+    "claude-switch",
+    "homelab-v2"
+  ]
+}
