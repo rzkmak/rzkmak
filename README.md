@@ -9,8 +9,8 @@ Looking ahead, I'm interested in early-stage startups, teams expanding into new 
 <!-- REPOS:START -->
 | Repository | Description | Language | Updated |
 | :--- | :--- | :--- | :--- |
+| **[opencode-deepseek-websearch](https://github.com/rzkmak/opencode-deepseek-websearch)** | Opencode 2 Websearch Integration for Deepseek Search | TypeScript | `2026-12-14` |
 | **[opencode-neuralwatt-models](https://github.com/rzkmak/opencode-neuralwatt-models)** | OpenCode 2 plugin syncing NeuralWatt's live /v1/models catalog | TypeScript | `2026-12-14` |
-| **[opencode-deepseek-websearch](https://github.com/rzkmak/opencode-deepseek-websearch)** | Opencode 2 Websearch Integration for Deepseek Search | TypeScript | `2026-12-11` |
 | **[orca-neuralwatt-usage](https://github.com/rzkmak/orca-neuralwatt-usage)** | Show Neuralwatt Usage Inside Orca Workspace | TypeScript | `2026-12-04` |
 | **[skills](https://github.com/rzkmak/skills)** | Personal collection of Zero-MCP agent skills with embedded evaluation gates | Shell | `2026-10-25` |
 | **[example-receipt-extraction-eval](https://github.com/rzkmak/example-receipt-extraction-eval)** | 🎓 Learning sandbox: LLM evals & observability end to end — Dokimos judges, Phoenix traces, bilingual receipts (Spring Boot 4 · Spring AI 2). | Java | `2026-10-24` |
