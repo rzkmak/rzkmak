@@ -18,3 +18,9 @@ Looking ahead, I'm interested in early-stage startups, teams expanding into new 
 | **[claude-switch](https://github.com/rzkmak/claude-switch)** *(archived)* | or `csw`, Switch between Claude CLI accounts in seconds (whether api key, byok, or oauth) - perfect for managing multiple subscriptions across platform (z.ai, Anthropic, ollama etc.) | Shell | `2026-03-29` |
 | **[homelab-v2](https://github.com/rzkmak/homelab-v2)** | My own personal homelab, hosted in small Dell Optiplex 3070 | Makefile | `2025-11-09` |
 <!-- REPOS:END -->
+
+### 🛠️ Building
+
+| Product | Description |
+| :--- | :--- |
+| **[StreamKit](https://streamkit.pencipta.com/en)** | Browser-source streaming tools and overlays for OBS, Streamlabs, and TikTok Live Studio, including stream decks, timers, chat, and face effects. |
